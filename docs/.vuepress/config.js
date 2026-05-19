@@ -25,21 +25,17 @@ module.exports = {
         text: '开发基础',  //默认显示        
         ariaLabel: '开发基础',  //用于识别的label
         items: [
-          { text: 'JavaScript', link: '/pages/develop/javascript.md' },
-          //点击标签会跳转至link的markdown文件生成的页面
-          { text: 'Css', link: '/pages/develop/css.md' },
-          { text: 'Vue', link: '/pages/develop/vue.md' },
-          { text: '浏览器', link: '/pages/develop/browser.md' },
-          { text: '数据结构and算法', link: '/pages/develop/dataStructure.md' },
-          { text: 'git', link: '/pages/develop/git.md' },
-          { text: 'webpack', link: '/pages/develop/webpack.md' },
+          { text: '前端开发', link: '/pages/develop/front/javascript.md' },
+          { text: '开发工具', link: '/pages/develop/tools/git.md' },
         ]
       },
       {
         text: '计算机基础',
         ariaLabel: '计算机基础',
         items: [
-          { text: '机器学习基础', link: '/pages/cs/machineLearning.md' },
+          { text: '机器学习', link: '/pages/cs/machineLearning.md' },
+          { text: '深度学习', link: '/pages/cs/deepLearning.md' },
+          { text: '常用算法', link: '/pages/cs/dataStructure.md' },
         ]
       },
       {
@@ -67,11 +63,12 @@ module.exports = {
           sidebarDepth: 1,    //  设置侧边导航自动提取markdown文件标题的层级，默认1为h2层级
           children: [
             ['machineLearning.md', '机器学习'],//菜单名称为'子菜单1'，跳转至/pages/folder1/test1.md
-
+            ['deepLearning.md', '深度学习'],
+            ['dataStructure.md', '常见算法'],
           ]
         },
       ],
-      '/pages/develop/': [
+      '/pages/develop/front/': [
         {
           title: '前端开发',
           collapsable: true,
@@ -79,16 +76,18 @@ module.exports = {
           children: [
             ['javascript.md', 'JavaScript'],
             ['css.md', 'Css'],
+            ['html.md', 'Html'],
             ['browser.md', '浏览器'],
             ['vue.md', 'Vue'],
           ]
         },
+      ],
+      '/pages/develop/tools/': [
         {
           title: '开发工具',
           collapsable: true,
           sidebarDepth: 1,
           children: [
-            ['dataStructure.md', '数据结构and算法'],
             ['git.md', 'git'],
             ['webpack.md', 'webpack'],
           ]

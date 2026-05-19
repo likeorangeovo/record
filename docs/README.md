@@ -4,7 +4,7 @@ heroImage: /avatar.jpg
 heroText: 青山小站
 tagline: Live a good life meet slowly
 actionText: 随便看看 →
-actionLink: /pages/frontend/javascript.md
+actionLink: /pages/cs/deepLearning.md
 features:
 - title: 前端er
   details: 主要通过vue开发的前端小白
