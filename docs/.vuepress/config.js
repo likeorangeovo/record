@@ -35,6 +35,7 @@ module.exports = {
         items: [
           { text: '机器学习', link: '/pages/cs/machineLearning.md' },
           { text: '深度学习', link: '/pages/cs/deepLearning.md' },
+          { text: '大模型架构笔记', link: '/pages/cs/gpt2.md' },
           { text: '常用算法', link: '/pages/cs/dataStructure.md' },
         ]
       },
@@ -65,6 +66,24 @@ module.exports = {
             ['machineLearning.md', '机器学习'],//菜单名称为'子菜单1'，跳转至/pages/folder1/test1.md
             ['deepLearning.md', '深度学习'],
             ['dataStructure.md', '常见算法'],
+          ]
+        },
+        {
+          title: '大模型架构笔记',
+          collapsable: true,
+          sidebarDepth: 1,
+          children: [
+            ['gpt2.md', '系列目录'],
+            ['llm/01-input.md', '01.1 输入嵌入与残差连接'],
+            ['llm/01-attention.md', '01.2 多头自注意力'],
+            ['llm/01-ffn.md', '01.3 FFN 与输出层'],
+            ['llm/02-position-norm.md', '02 位置编码、归一化与 SwiGLU'],
+            ['llm/03-kv-cache.md', '03 KV Cache 与逐词生成'],
+            ['llm/04-swiglu-flash.md', '04 FlashAttention 的分块计算'],
+            ['llm/05-kv-sharing.md', '05 从 MHA 到 MLA'],
+            ['llm/06-long-context.md', '06 长上下文里的注意力'],
+            ['llm/07-moe.md', '07 MoE 与专家路由'],
+            ['llm/08-residual-output.md', '08 残差、记忆和输出'],
           ]
         },
       ],
